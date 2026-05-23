@@ -6,7 +6,7 @@ from sklearn.cluster import KMeans
 from sklearn.metrics import silhouette_score
 from matplotlib.backends.backend_pdf import PdfPages
 
-# Autor: Cawa Estevan Torquato Rodrigues
+# Autor: Carlos Eduardo Torquato Rodrigues
 # Atividade: Análise de clusterização com KMeans - Dataset de crédito
 
 # 1. Carregar dados
@@ -70,7 +70,7 @@ with PdfPages('analise_kmeans_credito.pdf') as pdf:
     ax_titulo.axis('off')
     ax_titulo.text(0.5, 0.6, "Análise de Clusterização com KMeans", fontsize=16, ha='center', fontweight='bold')
     ax_titulo.text(0.5, 0.4, "Dataset: credito.csv", fontsize=12, ha='center')
-    ax_titulo.text(0.5, 0.3, f"Aluno: Cawa Estevan Torquato Rodrigues", fontsize=12, ha='center')
+    ax_titulo.text(0.5, 0.3, f"Aluno: Carlos Eduardo Torquato Rodrigues", fontsize=12, ha='center')
     ax_titulo.text(0.5, 0.2, "Disciplina: Tópicos Especiais III", fontsize=12, ha='center')
     pdf.savefig(fig_titulo)
     plt.close(fig_titulo)
@@ -126,7 +126,7 @@ with PdfPages('analise_kmeans_credito.pdf') as pdf:
     # Página de descrição textual
     fig5, ax = plt.subplots(figsize=(8, 6))
     ax.axis('off')
-    descricao = f"Análise de Clusterização - KMeans\n\nAluno: Cawa Estevan Torquato Rodrigues\n\nMelhor número de grupos: {melhor_k}\n\nCaracterísticas de cada grupo:\n\n"
+    descricao = f"Análise de Clusterização - KMeans\n\nAluno: Carlos Eduardo Torquato Rodrigues\n\nMelhor número de grupos: {melhor_k}\n\nCaracterísticas de cada grupo:\n\n"
     for c in range(melhor_k):
         descricao += f"Cluster {c}:\n"
         descricao += f"  - Renda média: R$ {renda_media[c]:.2f}\n"
